@@ -1,0 +1,12 @@
+# 악성 샘플과 디컴파일 결과는 절대 커밋하지 않는다
+*.apk
+*.dex
+*.jar
+*.java
+org/
+result/
+samples/
+
+__pycache__/
+.pytest_cache/
+*.enc
